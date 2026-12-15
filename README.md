@@ -27,6 +27,7 @@
 > Follow the installation and release links from these official sources. A similar
 > repository name or copied README does not establish that a download is official.
 
+
 <code>npx rea-agents setup</code>
 
 <br />
@@ -57,6 +58,10 @@ See a feature in an app that you want in your own product? Ask your agent to inv
 
 REA connects your agent to tools for inspecting native binaries, JavaScript and Electron apps, .NET assemblies, and websites. You can also use the same tools from your terminal. Analysis runs locally, and results include the evidence and limitations behind each conclusion.
 
+> [!NOTE]
+
+> **About this fork:** This is a personal fork of [morluto/rea](https://github.com/morluto/rea), kept for studying agent-driven reverse engineering and MCP tooling — how agents inspect binaries, Electron apps, and runtime behavior and back their claims with evidence. For installation and releases, use the official sources above; issues and contributions belong upstream.
+> 
 Setup registers REA with your agent and installs matching workflow instructions. Native analysis can use an existing Hopper, Ghidra, or IDA installation; setup can optionally install Hopper with approval. Static JavaScript analysis needs no native analysis engine.
 
 > **[Visit the REA website](https://rea.tools/)** for setup instructions, illustrated guides, and real case studies.
